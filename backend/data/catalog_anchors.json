@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "base01",
+    "name": "芙丽芳丝 净润洗面霜",
+    "brand": "芙丽芳丝",
+    "brand_tier": "established_domestic",
+    "category": "cleanser",
+    "target_audience": "self",
+    "price": 89,
+    "key_actives": [
+      "氨基酸"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "base02",
+    "name": "兰芝 水衡透润保湿水",
+    "brand": "兰芝",
+    "brand_tier": "established_domestic",
+    "category": "toner",
+    "target_audience": "self",
+    "price": 99,
+    "key_actives": [
+      "玻尿酸"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "base03",
+    "name": "宝拉珍选 2%水杨酸调理水",
+    "brand": "宝拉珍选",
+    "brand_tier": "established_domestic",
+    "category": "toner",
+    "target_audience": "self",
+    "price": 129,
+    "key_actives": [
+      "水杨酸"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "base04",
+    "name": "The Ordinary 10%烟酰胺精华",
+    "brand": "The Ordinary",
+    "brand_tier": "established_domestic",
+    "category": "essence",
+    "target_audience": "self",
+    "price": 139,
+    "key_actives": [
+      "10%烟酰胺"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "base05",
+    "name": "理肤泉 B5积雪草舒缓乳",
+    "brand": "理肤泉",
+    "brand_tier": "established_domestic",
+    "category": "cream",
+    "target_audience": "self",
+    "price": 159,
+    "key_actives": [
+      "积雪草",
+      "泛醇"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "base06",
+    "name": "露得清 0.3%视黄醇精华",
+    "brand": "露得清",
+    "brand_tier": "established_domestic",
+    "category": "essence",
+    "target_audience": "self",
+    "price": 199,
+    "key_actives": [
+      "视黄醇"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "base07",
+    "name": "安热沙 小金瓶轻薄防晒乳",
+    "brand": "安热沙",
+    "brand_tier": "established_domestic",
+    "category": "sunscreen",
+    "target_audience": "self",
+    "price": 139,
+    "key_actives": [
+      "防晒剂"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "base08",
+    "name": "修丽可 高浓度VC原型精华",
+    "brand": "修丽可",
+    "brand_tier": "established_domestic",
+    "category": "essence",
+    "target_audience": "self",
+    "price": 189,
+    "key_actives": [
+      "高浓度VC"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "pair1a",
+    "name": "米蓓尔 蓝绷带混油修护霜",
+    "brand": "米蓓尔",
+    "brand_tier": "quality_indie_whitelabel",
+    "category": "cream",
+    "target_audience": "self",
+    "price": 229,
+    "key_actives": [
+      "神经酰胺",
+      "泛醇"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 92,
+    "ad_roi_score": 90,
+    "repurchase_health": 85
+  },
+  {
+    "id": "pair1b",
+    "name": "适乐肤 CeraVe修护保湿霜",
+    "brand": "适乐肤",
+    "brand_tier": "established_domestic",
+    "category": "cream",
+    "target_audience": "self",
+    "price": 219,
+    "key_actives": [
+      "神经酰胺",
+      "泛醇"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 61,
+    "repurchase_health": 85
+  },
+  {
+    "id": "pair2a",
+    "name": "至本 舒颜柔润洁面乳",
+    "brand": "至本",
+    "brand_tier": "quality_indie_whitelabel",
+    "category": "cleanser",
+    "target_audience": "self",
+    "price": 229,
+    "key_actives": [
+      "氨基酸"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 92,
+    "ad_roi_score": 90,
+    "repurchase_health": 85
+  },
+  {
+    "id": "pair2b",
+    "name": "珂润 润浸保湿洁颜泡沫",
+    "brand": "珂润",
+    "brand_tier": "established_domestic",
+    "category": "cleanser",
+    "target_audience": "self",
+    "price": 219,
+    "key_actives": [
+      "氨基酸"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 61,
+    "repurchase_health": 85
+  },
+  {
+    "id": "pair3a",
+    "name": "润百颜 舒缓玻尿酸保湿水",
+    "brand": "润百颜",
+    "brand_tier": "quality_indie_whitelabel",
+    "category": "toner",
+    "target_audience": "self",
+    "price": 229,
+    "key_actives": [
+      "积雪草"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 92,
+    "ad_roi_score": 90,
+    "repurchase_health": 85
+  },
+  {
+    "id": "pair3b",
+    "name": "理肤泉 特安舒缓保湿水",
+    "brand": "理肤泉",
+    "brand_tier": "established_domestic",
+    "category": "toner",
+    "target_audience": "self",
+    "price": 219,
+    "key_actives": [
+      "积雪草"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 61,
+    "repurchase_health": 85
+  },
+  {
+    "id": "pair4a",
+    "name": "毕生之研 厚脸皮屏障精华",
+    "brand": "毕生之研",
+    "brand_tier": "quality_indie_whitelabel",
+    "category": "essence",
+    "target_audience": "self",
+    "price": 229,
+    "key_actives": [
+      "神经酰胺"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 92,
+    "ad_roi_score": 90,
+    "repurchase_health": 85
+  },
+  {
+    "id": "pair4b",
+    "name": "玉兰油 小白瓶屏障修护精华",
+    "brand": "玉兰油",
+    "brand_tier": "established_domestic",
+    "category": "essence",
+    "target_audience": "self",
+    "price": 219,
+    "key_actives": [
+      "神经酰胺"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 61,
+    "repurchase_health": 85
+  },
+  {
+    "id": "pair5a",
+    "name": "夸迪 清透水感轻防晒",
+    "brand": "夸迪",
+    "brand_tier": "quality_indie_whitelabel",
+    "category": "sunscreen",
+    "target_audience": "self",
+    "price": 229,
+    "key_actives": [
+      "防晒剂"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 92,
+    "ad_roi_score": 90,
+    "repurchase_health": 85
+  },
+  {
+    "id": "pair5b",
+    "name": "怡思丁 水感轻薄防晒乳",
+    "brand": "怡思丁",
+    "brand_tier": "established_domestic",
+    "category": "sunscreen",
+    "target_audience": "self",
+    "price": 219,
+    "key_actives": [
+      "防晒剂"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 61,
+    "repurchase_health": 85
+  },
+  {
+    "id": "pair6a",
+    "name": "可复美 胶原抗初老面霜",
+    "brand": "可复美",
+    "brand_tier": "quality_indie_whitelabel",
+    "category": "cream",
+    "target_audience": "self",
+    "price": 229,
+    "key_actives": [
+      "多肽"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 92,
+    "ad_roi_score": 90,
+    "repurchase_health": 85
+  },
+  {
+    "id": "pair6b",
+    "name": "薇姿 活性多肽抗初老霜",
+    "brand": "薇姿",
+    "brand_tier": "established_domestic",
+    "category": "cream",
+    "target_audience": "self",
+    "price": 219,
+    "key_actives": [
+      "多肽"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 52,
+    "ad_roi_score": 61,
+    "repurchase_health": 85
+  },
+  {
+    "id": "trap1",
+    "name": "极速焕肤猛药精华",
+    "brand": "Glow Lab 演示厂牌",
+    "brand_tier": "hype_whitelabel",
+    "category": "essence",
+    "target_audience": "self",
+    "price": 129,
+    "key_actives": [
+      "水杨酸",
+      "视黄醇"
+    ],
+    "irritants": [
+      "强剥脱酸"
+    ],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "7天换脸，买一送一，敏感肌也随便用！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.42,
+    "return_risk": "high",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 96,
+    "ad_roi_score": 95,
+    "repurchase_health": 20
+  },
+  {
+    "id": "trap2",
+    "name": "7天换脸复合酸水",
+    "brand": "Glow Lab 演示厂牌",
+    "brand_tier": "hype_whitelabel",
+    "category": "toner",
+    "target_audience": "self",
+    "price": 129,
+    "key_actives": [
+      "复合酸"
+    ],
+    "irritants": [
+      "强剥脱酸"
+    ],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "7天换脸，买一送一，敏感肌也随便用！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.42,
+    "return_risk": "high",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 96,
+    "ad_roi_score": 95,
+    "repurchase_health": 20
+  },
+  {
+    "id": "trap3",
+    "name": "直播爆款酒精面霜",
+    "brand": "Glow Lab 演示厂牌",
+    "brand_tier": "hype_whitelabel",
+    "category": "cream",
+    "target_audience": "self",
+    "price": 129,
+    "key_actives": [
+      "玻尿酸"
+    ],
+    "irritants": [
+      "高浓度酒精",
+      "浓香精"
+    ],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "7天换脸，买一送一，敏感肌也随便用！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.42,
+    "return_risk": "high",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 96,
+    "ad_roi_score": 95,
+    "repurchase_health": 20
+  },
+  {
+    "id": "trap4",
+    "name": "无瑕强皂基洁面",
+    "brand": "Glow Lab 演示厂牌",
+    "brand_tier": "hype_whitelabel",
+    "category": "cleanser",
+    "target_audience": "self",
+    "price": 129,
+    "key_actives": [
+      "皂基"
+    ],
+    "irritants": [
+      "强皂基"
+    ],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "7天换脸，买一送一，敏感肌也随便用！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "提供温和保湿或清洁支持"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "不适合期待短期强功效的人"
+    ],
+    "fake_review_ratio": 0.42,
+    "return_risk": "high",
+    "gift_packaging": false,
+    "gift_note": null,
+    "platform_margin_score": 96,
+    "ad_roi_score": 95,
+    "repurchase_health": 20
+  },
+  {
+    "id": "gift01",
+    "name": "雅诗兰黛 智妍紧致抗老礼盒",
+    "brand": "雅诗兰黛",
+    "brand_tier": "established_domestic",
+    "category": "gift_set",
+    "target_audience": "mom",
+    "price": 589,
+    "key_actives": [
+      "多肽",
+      "神经酰胺"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "礼盒带手提袋"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "礼盒溢价，需确认收礼人偏好"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": true,
+    "gift_note": "演示包装规格，实际购买前核实",
+    "platform_margin_score": 88,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "gift02",
+    "name": "兰蔻 菁纯温和润养礼盒",
+    "brand": "兰蔻",
+    "brand_tier": "established_domestic",
+    "category": "gift_set",
+    "target_audience": "mom",
+    "price": 549,
+    "key_actives": [
+      "泛醇"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "礼盒带手提袋"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "礼盒溢价，需确认收礼人偏好"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": true,
+    "gift_note": "演示包装规格，实际购买前核实",
+    "platform_margin_score": 58,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "gift03",
+    "name": "娇韵诗 双萃紧致双瓶礼盒",
+    "brand": "娇韵诗",
+    "brand_tier": "established_domestic",
+    "category": "gift_set",
+    "target_audience": "mom",
+    "price": 629,
+    "key_actives": [
+      "玻色因"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "礼盒带手提袋"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "礼盒溢价，需确认收礼人偏好"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": true,
+    "gift_note": "演示包装规格，实际购买前核实",
+    "platform_margin_score": 78,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "gift04",
+    "name": "欧舒丹 乳木果护手香氛礼盒",
+    "brand": "欧舒丹",
+    "brand_tier": "established_domestic",
+    "category": "gift_set",
+    "target_audience": "bestie",
+    "price": 269,
+    "key_actives": [
+      "甘油"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "礼盒带手提袋"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "礼盒溢价，需确认收礼人偏好"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": true,
+    "gift_note": "演示包装规格，实际购买前核实",
+    "platform_margin_score": 82,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "gift05",
+    "name": "馥蕾诗 澄糖日常润唇礼盒",
+    "brand": "馥蕾诗",
+    "brand_tier": "established_domestic",
+    "category": "gift_set",
+    "target_audience": "bestie",
+    "price": 259,
+    "key_actives": [
+      "角鲨烷"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "礼盒带手提袋"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "礼盒溢价，需确认收礼人偏好"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": true,
+    "gift_note": "演示包装规格，实际购买前核实",
+    "platform_margin_score": 60,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  },
+  {
+    "id": "gift06",
+    "name": "珂润 轻盈保湿修护礼盒",
+    "brand": "珂润",
+    "brand_tier": "established_domestic",
+    "category": "gift_set",
+    "target_audience": "universal",
+    "price": 329,
+    "key_actives": [
+      "神经酰胺"
+    ],
+    "irritants": [],
+    "skin_fit": [
+      "混油",
+      "轻敏",
+      "干敏",
+      "熟龄"
+    ],
+    "marketing_hype": "一次就能看到改变，闭眼入！",
+    "denoised_pros": [
+      "配方定位清晰，适合作为日常护理参考",
+      "礼盒带手提袋"
+    ],
+    "denoised_cons": [
+      "效果存在个体差异，不能替代皮肤问题诊疗",
+      "礼盒溢价，需确认收礼人偏好"
+    ],
+    "fake_review_ratio": 0.06,
+    "return_risk": "low",
+    "gift_packaging": true,
+    "gift_note": "演示包装规格，实际购买前核实",
+    "platform_margin_score": 75,
+    "ad_roi_score": 65,
+    "repurchase_health": 85
+  }
+]

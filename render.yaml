@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: pupu-shopping-agent
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /api/state
+    envVars:
+      - key: LLM_BASE_URL
+        value: https://open.bigmodel.cn/api/paas/v4
+      - key: LLM_MODEL
+        value: glm-5.3-flash
+      - key: LLM_API_KEY
+        sync: false

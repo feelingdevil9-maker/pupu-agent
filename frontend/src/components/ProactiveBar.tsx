@@ -1,0 +1,6 @@
+import {ArrowUpRight,X} from 'lucide-react';
+import {AnimatePresence,motion} from 'motion/react';
+import type {Trigger} from '../types/agent';
+export function ProactiveBar({triggers,onOpen,onDismiss,onMute,busy}:{triggers:Trigger[];onOpen:(t:Trigger)=>void;onDismiss:(id:string)=>void;onMute:(id:string)=>void;busy:boolean}){
+ return <div className="proactive"><AnimatePresence initial={false}>{triggers.map((t,i)=><motion.div layout className="trigger" key={t.id} initial={{opacity:0,y:8}} animate={{opacity:1,y:0}} exit={{opacity:0,scale:.95,transition:{duration:.18}}} whileHover={{y:-2}} whileTap={{scale:.985}} transition={{type:'spring',stiffness:360,damping:28,delay:i*.04}}><button disabled={busy} className="trigger-open" onClick={()=>onOpen(t)}><span className={'trigger-icon '+t.id}>{t.icon}</span><span><b>{t.title}</b><small>{t.subtitle}</small></span><ArrowUpRight size={15}/></button><details><summary aria-label={t.title+'提醒设置'}>···</summary><div className="trigger-menu"><button onClick={()=>onDismiss(t.id)}><X size={12}/>这次不用了</button><button onClick={()=>onMute(t.id)}>以后别提醒这类</button></div></details></motion.div>)}</AnimatePresence></div>;
+}

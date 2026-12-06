@@ -1,0 +1,16 @@
+.git
+.venv
+.env
+node_modules
+frontend/node_modules
+frontend/dist
+frontend/dist-static
+github-pages
+artifacts
+backend/data/raw
+backend/data/user_memory.json
+backend/data/session_state.json
+backend/data/*backup*.json
+__pycache__
+*.pyc
+.DS_Store
